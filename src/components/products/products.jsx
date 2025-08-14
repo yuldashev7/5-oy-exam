@@ -17,7 +17,7 @@ const Products = () => {
 
       <Grid container spacing={2} mt="40px">
         {productsData.map((item) => (
-          <Grid container size={3} key={item.id}>
+          <Grid size={3} key={item.id}>
             <Stack
               width="200px"
               bgcolor="#f9f8f8"
